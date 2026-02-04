@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+    
+    <top>
+        <VBox spacing="10">
+            <Label text="Customer Management" style="-fx-font-size: 24; -fx-font-weight: bold;"/>
+        </VBox>
+    </top>
+    
+    <center>
+        <TableView prefHeight="400">
+            <columns>
+                <TableColumn text="First Name" prefWidth="120"/>
+                <TableColumn text="Last Name" prefWidth="120"/>
+                <TableColumn text="Email" prefWidth="150"/>
+                <TableColumn text="Phone" prefWidth="120"/>
+                <TableColumn text="License Number" prefWidth="120"/>
+            </columns>
+        </TableView>
+    </center>
+    
+    <bottom>
+        <VBox spacing="15">
+            <Label text="Add Customer:" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+            
+            <HBox spacing="10">
+                <TextField promptText="First Name" prefWidth="120"/>
+                <TextField promptText="Last Name" prefWidth="120"/>
+                <TextField promptText="Email" prefWidth="150"/>
+                <TextField promptText="Phone" prefWidth="120"/>
+                <TextField promptText="License Number" prefWidth="120"/>
+            </HBox>
+            
+            <HBox spacing="10">
+                <Button text="Add Customer" style="-fx-background-color: #27ae60; -fx-text-fill: white;"/>
+                <Button text="Delete Customer" style="-fx-background-color: #e74c3c; -fx-text-fill: white;"/>
+                <Button text="Clear"/>
+                <Button text="Back to Dashboard"/>
+            </HBox>
+        </VBox>
+    </bottom>
+</BorderPane>

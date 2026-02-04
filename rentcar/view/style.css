@@ -1,0 +1,188 @@
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-background-color: #f8f9fa;
+}
+
+/* Login Screen */
+.login-container {
+    -fx-background-color: linear-gradient(to bottom right, #667eea, #764ba2);
+    -fx-background-radius: 15;
+}
+
+.login-box {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 20, 0, 0, 0);
+}
+
+/* Main Dashboard */
+.dashboard-header {
+    -fx-background-color: linear-gradient(to right, #2c3e50, #34495e);
+}
+
+.title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2c3e50;
+}
+
+.welcome-text {
+    -fx-font-size: 18px;
+    -fx-text-fill: #7f8c8d;
+}
+
+/* Cards */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 15, 0, 0, 0);
+    -fx-padding: 20;
+}
+
+.stats-card {
+    -fx-background-radius: 15;
+    -fx-padding: 25;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 10, 0, 0, 0);
+}
+
+.stats-card-blue {
+    -fx-background-color: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.stats-card-green {
+    -fx-background-color: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+}
+
+.stats-card-red {
+    -fx-background-color: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%);
+}
+
+.stats-card-orange {
+    -fx-background-color: linear-gradient(135deg, #ff7e5f 0%, #feb47b 100%);
+}
+
+/* Buttons */
+.button {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 2);
+    -fx-transition: all 0.3s;
+}
+
+.button:hover {
+    -fx-scale-x: 1.05;
+    -fx-scale-y: 1.05;
+}
+
+.button-primary {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+.button-success {
+    -fx-background-color: #27ae60;
+    -fx-text-fill: white;
+}
+
+.button-danger {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+}
+
+.button-warning {
+    -fx-background-color: #f39c12;
+    -fx-text-fill: white;
+}
+
+/* Table View */
+.table-view {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #bdc3c7;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.1), 10, 0, 0, 0);
+}
+
+.table-view .column-header {
+    -fx-background-color: linear-gradient(#34495e, #2c3e50);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-radius: 0;
+}
+
+/* Form Elements */
+.text-field, .combo-box, .password-field {
+    -fx-pref-height: 40px;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #bdc3c7;
+    -fx-padding: 10px;
+    -fx-font-size: 14px;
+}
+
+.text-field:focused, .combo-box:focused {
+    -fx-border-color: #3498db;
+    -fx-effect: dropshadow(three-pass-box, rgba(52,152,219,0.3), 5, 0, 0, 0);
+}
+
+/* Car Cards */
+.car-card {
+    -fx-background-color: white;
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.15), 15, 0, 0, 0);
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+.car-card:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.3), 20, 0, 0, 0);
+    -fx-translate-y: -5;
+}
+
+.car-image {
+    -fx-background-radius: 15 15 0 0;
+}
+
+.car-info {
+    -fx-padding: 15;
+}
+
+/* Status Labels */
+.status-available {
+    -fx-text-fill: #27ae60;
+    -fx-font-weight: bold;
+    -fx-background-color: #d5f4e6;
+    -fx-padding: 5 10;
+    -fx-background-radius: 10;
+}
+
+.status-rented {
+    -fx-text-fill: #e74c3c;
+    -fx-font-weight: bold;
+    -fx-background-color: #fadbd8;
+    -fx-padding: 5 10;
+    -fx-background-radius: 10;
+}
+
+.status-maintenance {
+    -fx-text-fill: #f39c12;
+    -fx-font-weight: bold;
+    -fx-background-color: #fdebd0;
+    -fx-padding: 5 10;
+    -fx-background-radius: 10;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { -fx-opacity: 0; }
+    to { -fx-opacity: 1; }
+}
+
+.fade-in {
+    -fx-animation: fadeIn 0.5s;
+}

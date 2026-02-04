@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1">
+    <padding><Insets top="20" right="20" bottom="20" left="20"/></padding>
+    
+    <top>
+        <VBox spacing="10">
+            <Label text="Car Management" style="-fx-font-size: 24; -fx-font-weight: bold;"/>
+            <HBox spacing="10">
+                <TextField promptText="Search cars..." prefWidth="300"/>
+                <Button text="Search"/>
+                <Button text="Show All"/>
+            </HBox>
+        </VBox>
+    </top>
+    
+    <center>
+        <TableView prefHeight="400">
+            <columns>
+                <TableColumn text="License Plate" prefWidth="120"/>
+                <TableColumn text="Brand" prefWidth="100"/>
+                <TableColumn text="Model" prefWidth="100"/>
+                <TableColumn text="Year" prefWidth="80"/>
+                <TableColumn text="Color" prefWidth="80"/>
+                <TableColumn text="Daily Rate" prefWidth="100"/>
+                <TableColumn text="Status" prefWidth="100"/>
+            </columns>
+        </TableView>
+    </center>
+    
+    <bottom>
+        <VBox spacing="15">
+            <Label text="Add New Car:" style="-fx-font-size: 16; -fx-font-weight: bold;"/>
+            
+            <HBox spacing="10">
+                <TextField promptText="License Plate" prefWidth="120"/>
+                <TextField promptText="Brand" prefWidth="100"/>
+                <TextField promptText="Model" prefWidth="100"/>
+                <TextField promptText="Year" prefWidth="80"/>
+                <TextField promptText="Color" prefWidth="80"/>
+                <TextField promptText="Daily Rate" prefWidth="100"/>
+                <ComboBox promptText="Status" prefWidth="100"/>
+            </HBox>
+            
+            <HBox spacing="10">
+                <Button text="Add Car" style="-fx-background-color: #27ae60; -fx-text-fill: white;"/>
+                <Button text="Update Car" style="-fx-background-color: #3498db; -fx-text-fill: white;"/>
+                <Button text="Delete Car" style="-fx-background-color: #e74c3c; -fx-text-fill: white;"/>
+                <Button text="Clear"/>
+                <Button text="Back to Dashboard"/>
+            </HBox>
+        </VBox>
+    </bottom>
+</BorderPane>
