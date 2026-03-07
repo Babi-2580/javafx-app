@@ -79,3 +79,12 @@ rentals - Rental transactions
 
 📄 License
 MIT License - Free to use and modify
+## 📈 GitHub Stats
+
+![Babi-2580's GitHub stats](https://github-readme-stats.vercel.app/api?username=Babi-2580&show_icons=true&theme=radical)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Babi-2580&theme=radical)
+
+## 📅 Contribution Calendar
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Babi-2580&theme=react-dark)
